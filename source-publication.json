@@ -3,17 +3,18 @@
   "Project": "FishingActionMPFix",
   "Repository": "antikristianos/FishingActionMPFix",
   "Branch": "main",
-  "Tag": "v1.3",
-  "ModVersion": "1.3",
+  "Tag": "v1.4",
+  "ModVersion": "1.4",
   "CollectionVersion": null,
   "WorkshopId": 3776009088,
   "WorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3776009088",
-  "UploadManifestSha256": "59E6DDD32C0D5A7C046E3E9A09F79D84F772EFBEF17EBD3421177BB6EEBB9D02",
+  "UploadManifestSha256": "6C275FED255522359695FB7D793B315AFF6C09B5CBCDEB396376F9DC16719467",
   "Artifact": {
-    "Path": "mods/FishingActionMPFix/42.22/media/java/FishingActionMPFix.jar",
-    "Size": 50783,
-    "Sha256": "EEEC16455EC3DC73594118F9B1342322FC084C6CDDA3D9BDE9570CF3EA4E4F67"
+    "Path": "mods/FishingActionMPFix/42.23/media/java/FishingActionMPFix.jar",
+    "Size": 56856,
+    "Sha256": "B16AFB516ED107128159C58128FF490CB2C71B9D6F6791DD519C0D75D58773A9"
   },
+  "AdditionalArtifacts": [],
   "Sources": [
     {
       "Path": ".gitignore",
@@ -22,73 +23,88 @@
     },
     {
       "Path": "MANIFEST.MF",
-      "Size": 156,
-      "Sha256": "C86383719D5F2E86AE7133A6B07C72F3CC00F3B5D6A7A5295754EA3165E97CAD"
+      "Size": 162,
+      "Sha256": "D289ADC0DA9B2897D8992828F17D207EA325FEF00224D29BBED9CE4CFE4AC636"
     },
     {
       "Path": "README.md",
       "Size": 1451,
-      "Sha256": "C8B0660161D3CB7EBE9E24E4076CC998F2756DE257792A9A69444D2146562F45"
+      "Sha256": "04F20D1E165AFB49B70BDBFF3B7D35E904FF55B84EB8CDA3379FB40FC37104AA"
     },
     {
       "Path": "build.json",
-      "Size": 8026,
-      "Sha256": "B5BEDAEF69B7A3ABBEEBFCD8D75E5FA4D64A41C5A14F3FCF79CD67B91D5DD438"
+      "Size": 8833,
+      "Sha256": "8B98FA1CD7BDD38973FA47037033DB10A905EE5A725217788F30EDAA2BA47DDC"
     },
     {
       "Path": "build.ps1",
-      "Size": 2600,
-      "Sha256": "8389B7B0B5515387FA5D9B3989FED7C8629DA7762817C03AD266B69DE5B2B0FD"
+      "Size": 3103,
+      "Sha256": "16140C65089C32D82CE1CD8111BD33EC4CFA5D0D93BDDA5192D36C4A7D624EDF"
     },
     {
-      "Path": "runtime/42.22/media/lua/client/FishingActionMPFix/FishingBubbleAuthority.lua",
+      "Path": "runtime/42.23/media/lua/client/FishingActionMPFix/FishingBubbleAuthority.lua",
       "Size": 2495,
       "Sha256": "9221E8992190F7F4310DF2FFBF0E4CDB9FAAA05A79DB30AA2F68219F857E92BF"
     },
     {
-      "Path": "runtime/42.22/media/lua/client/FishingActionMPFix/FishingLureQueueFix.lua",
+      "Path": "runtime/42.23/media/lua/client/FishingActionMPFix/FishingCastClient.lua",
+      "Size": 5537,
+      "Sha256": "7F34F8C089F7BD1C7E4ED4646E29AF40EE69D2665F60FE2E3F57A407C0A7ABC2"
+    },
+    {
+      "Path": "runtime/42.23/media/lua/client/FishingActionMPFix/FishingLureQueueFix.lua",
       "Size": 676,
       "Sha256": "DC2E828BCF939463BE9D3EB45127CB10F3D64219B2C87014CA0B9013090314A6"
     },
     {
-      "Path": "runtime/42.22/media/lua/client/FishingActionMPFix/FishingMinigameScale.lua",
+      "Path": "runtime/42.23/media/lua/client/FishingActionMPFix/FishingMinigameScale.lua",
       "Size": 3262,
       "Sha256": "3164279C97FC52F207585E4DFB7A32970548BFE89F0A00C0A3D72DE631CF48DA"
     },
     {
-      "Path": "runtime/42.22/media/lua/client/FishingActionMPFix/FishingPanelFix.lua",
+      "Path": "runtime/42.23/media/lua/client/FishingActionMPFix/FishingPanelFix.lua",
       "Size": 3083,
       "Sha256": "D03D1C3D8F10B0811AC4CCE1C02DE552BE75E979C42E40C298F9900E8642EF34"
     },
     {
-      "Path": "runtime/42.22/media/lua/server/FishingActionMPFix/FishingBubbleAuthorityServer.lua",
+      "Path": "runtime/42.23/media/lua/server/FishingActionMPFix/FishingBubbleAuthorityServer.lua",
       "Size": 744,
       "Sha256": "1E8EED112CA9EC8DA6482FA3381179B8301549CADA58B2A4DEDDED6D275DE28B"
     },
     {
-      "Path": "runtime/42.22/media/lua/server/FishingActionMPFix/FishingRodBreakServerFix.lua",
+      "Path": "runtime/42.23/media/lua/server/FishingActionMPFix/FishingCastServer.lua",
+      "Size": 4297,
+      "Sha256": "9E644C68055B3594DD414B12E84B8694082212D692267DE20FCB8E7082A26AE0"
+    },
+    {
+      "Path": "runtime/42.23/media/lua/server/FishingActionMPFix/FishingRodBreakServerFix.lua",
       "Size": 3078,
       "Sha256": "7B0D3705EA03E635FD4E4FA04B06CCFAE9098D19B5F165767DA9D72B6DB6BC6A"
     },
     {
-      "Path": "runtime/42.22/media/lua/shared/FishingActionMPFix/FishingLineConsumptionFix.lua",
+      "Path": "runtime/42.23/media/lua/shared/FishingActionMPFix/FishingEscapeFix.lua",
+      "Size": 1749,
+      "Sha256": "A8254B6B525A642CAF8F0DECD0E05D0FD5C81FE293A8DF0BB5278AEE707D7A6C"
+    },
+    {
+      "Path": "runtime/42.23/media/lua/shared/FishingActionMPFix/FishingLineConsumptionFix.lua",
       "Size": 1434,
       "Sha256": "78033DC5EBD04C28AF61A8DE44BCB15B46F1C77329F78C678583866643A670C6"
     },
     {
-      "Path": "runtime/42.22/media/lua/shared/FishingActionMPFix/FishingPanelPersistence.lua",
+      "Path": "runtime/42.23/media/lua/shared/FishingActionMPFix/FishingPanelPersistence.lua",
       "Size": 2773,
       "Sha256": "6E2DD71CB89432AF7C37E03FCEE607C50D15221A16A75DE02C5031EAADF982E8"
     },
     {
-      "Path": "runtime/42.22/media/lua/shared/FishingActionMPFix/FishingRodBreakFix.lua",
+      "Path": "runtime/42.23/media/lua/shared/FishingActionMPFix/FishingRodBreakFix.lua",
       "Size": 1890,
       "Sha256": "CF7E7D05FA406DAE3E73901DE991BF700A5ECCD2D03A7286DDAE10113361F575"
     },
     {
-      "Path": "runtime/42.22/mod.info",
-      "Size": 741,
-      "Sha256": "E7113919DBFD915952EC8BA689843F90B74D2E2FA2B951A4ADD16170DF9F1747"
+      "Path": "runtime/42.23/mod.info",
+      "Size": 880,
+      "Sha256": "091A747DE9C116B7EDA39EBD5FD24D5D5CD879CCA71996E5B307473A1A3F6E42"
     },
     {
       "Path": "src/antikristianos/fishingactionmpfix/ConnectionScopedActionSelector.java",
@@ -99,6 +115,11 @@
       "Path": "src/antikristianos/fishingactionmpfix/FishingBubbleAuthority.java",
       "Size": 19681,
       "Sha256": "B0D10B5D0B3D83AC6567EF11D7CC2E0CE76636986639AAB0A629F133F934AA6E"
+    },
+    {
+      "Path": "src/antikristianos/fishingactionmpfix/FishingCastSync.java",
+      "Size": 7750,
+      "Sha256": "321DB00ADAD12DA54335FFE21531257E0CB87FEB60F68B78C11F4C24D48EBDDD"
     },
     {
       "Path": "src/antikristianos/fishingactionmpfix/FishingStateSync.java",
@@ -176,6 +197,21 @@
       "Sha256": "9FC7AC1F49B27FE1B0E3D46B28C51A9737150EB3817D3A686A688B1D72E103DA"
     },
     {
+      "Path": "src/antikristianos/fishingactionmpfix/PatchFishingActionStart.java",
+      "Size": 473,
+      "Sha256": "1B2DE3C04245EEC458738B051D553881F7BC842F2CC74F46230B1028D925556E"
+    },
+    {
+      "Path": "src/antikristianos/fishingactionmpfix/PatchFishingActionUpdate.java",
+      "Size": 482,
+      "Sha256": "2DE19357F5BFDBAE106736D8A9C72B2EACD9C1E8D5BB50A057115E11F50A08B5"
+    },
+    {
+      "Path": "src/antikristianos/fishingactionmpfix/PatchGameServerDisconnectPlayer.java",
+      "Size": 556,
+      "Sha256": "9F969026B68ABE82F85B11EF5C0408ADB1FD017440548A82F73E1AC27AEC7407"
+    },
+    {
       "Path": "src/antikristianos/fishingactionmpfix/PatchGameServerReceiveFishingDataRequest.java",
       "Size": 600,
       "Sha256": "230C536C09AA5D91554E34F6037373D34701A47ECA117609F94AED9DF0A6ACDC"
@@ -197,8 +233,8 @@
     },
     {
       "Path": "src/antikristianos/fishingactionmpfix/VanillaActionAccess.java",
-      "Size": 12667,
-      "Sha256": "F4BF618983FBE3CD51AE00E8F3C44971A6825E39C3C48CA94204E48BC6C91F23"
+      "Size": 14229,
+      "Sha256": "110A2E3E48E9AEEA0EF9B66F6FE2D214F83ECE198B301FFEB9074CCC63484B38"
     }
   ]
 }
