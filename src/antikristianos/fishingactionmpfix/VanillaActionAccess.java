@@ -98,6 +98,46 @@ public final class VanillaActionAccess {
         }
     }
 
+    static IsoPlayer castOwner(FishingAction action) throws IllegalAccessException {
+        Access current = getAccess();
+        return current == null ? null : current.player(action);
+    }
+
+    static byte castId(FishingAction action) throws IllegalAccessException {
+        Access current = getAccess();
+        if (current == null) throw new IllegalStateException("Fishing action ID unavailable");
+        return current.actionId(action);
+    }
+
+    static FishingAction activeCast(IsoPlayer owner) throws IllegalAccessException {
+        Access current = getAccess();
+        if (current == null || owner == null) return null;
+        FishingAction match = null;
+        for (Object action : current.actions()) {
+            if (action instanceof FishingAction fishing && current.player(action) == owner) {
+                if (match != null) return null;
+                match = fishing;
+            }
+        }
+        return match;
+    }
+
+    static boolean removeCast(FishingAction action) throws IllegalAccessException {
+        Access current = getAccess();
+        return current != null && current.actions().remove(action);
+    }
+
+    static void removeDisconnectedCasts(IsoPlayer owner) throws IllegalAccessException {
+        Access current = getAccess();
+        if (current == null) return;
+        Collection<Object> actions = current.actions();
+        for (Object action : actions) {
+            if (action instanceof FishingAction && current.player(action) == owner) {
+                actions.remove(action);
+            }
+        }
+    }
+
     public static void reserveTimedActionId() {
         Access current = getAccess();
         if (current == null) {
